@@ -7,7 +7,7 @@ category: system
 version: 0.1.2
 summary: Connect your Polar. Health and your other apps get read-only Nightly Recharge, sleep, activity, Cardio Load and training sessions.
 tags: [data]
-license: GPL-3.0-only
+license: MIT
 icon: icon.png
 source: https://github.com/oscarhenrycollins/wizard-polar
 runtime:
